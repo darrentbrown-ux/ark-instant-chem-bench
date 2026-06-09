@@ -1,0 +1,34 @@
+# Ark Dev Kit / Unreal Editor generated files
+# Don't commit the editor's working state — only the source assets
+# and the documentation.
+
+# Unreal-generated (Dev Kit output, .uasset binaries go in via LFS or not at all)
+Binaries/
+Build/
+DerivedDataCache/
+Intermediate/
+Saved/
+*.VC.db
+*.opensdf
+*.opendb
+*.sdf
+*.sln
+*.suo
+*.xcodeproj
+*.xcworkspace
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor swap / backup files
+*.swp
+*.swo
+*~
+*.bak
+*.tmp
+
+# Personal notes
+*.local.md
+TODO.local.md
